@@ -1,4 +1,5 @@
 source,source_poll_id,publication_date,period_start,period_end,period_text,surveyed_persons,parliament,institute,tasker,method,source_url
+dawum,4397,2026-12-02,2026-11-26,2026-11-30,,1150,Berliner Abgeordnetenhaus,Infratest dimap,RBB Abendschau / RBB 88.8,Telefon & Online,https://api.dawum.de/
 dawum,4345,2026-10-08,2026-10-02,2026-10-06,,1494,Berliner Abgeordnetenhaus,pollytix,The Goodforces,Online,https://api.dawum.de/
 dawum,4326,2026-09-18,2026-09-10,2026-09-16,,1000,Berliner Abgeordnetenhaus,INSA,Volt Berlin,Online,https://api.dawum.de/
 dawum,4327,2026-09-17,2026-09-03,2026-09-17,,3000,Berliner Abgeordnetenhaus,Civey,Der Tagesspiegel,Online,https://api.dawum.de/
