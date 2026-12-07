@@ -1,4 +1,5 @@
 source,source_poll_id,publication_date,period_start,period_end,period_text,surveyed_persons,parliament,institute,tasker,method,source_url
+dawum,4403,2026-12-07,2026-12-02,2026-12-07,,1000,Landtag von Sachsen-Anhalt,INSA,NIUS,Online,https://api.dawum.de/
 dawum,4301,2026-09-03,2026-08-20,2026-09-03,,1500,Landtag von Sachsen-Anhalt,Civey,WELT,Online,https://api.dawum.de/
 dawum,4300,2026-09-03,2026-09-01,2026-09-03,,1044,Landtag von Sachsen-Anhalt,Forschungsgruppe Wahlen,ZDF-Politbarometer,Telefon & Online,https://api.dawum.de/
 dawum,4295,2026-09-02,2026-08-26,2026-09-01,,1000,Landtag von Sachsen-Anhalt,INSA,NIUS,Online,https://api.dawum.de/
