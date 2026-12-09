@@ -1,4 +1,11 @@
 source,source_poll_id,party,percent,source_url
+dawum,4407,AfD,38,https://api.dawum.de/
+dawum,4407,SPD,23,https://api.dawum.de/
+dawum,4407,CDU,11,https://api.dawum.de/
+dawum,4407,Linke,10,https://api.dawum.de/
+dawum,4407,Sonstige,7,https://api.dawum.de/
+dawum,4407,Grüne,7,https://api.dawum.de/
+dawum,4407,BSW,4,https://api.dawum.de/
 dawum,4346,AfD,40,https://api.dawum.de/
 dawum,4346,SPD,20,https://api.dawum.de/
 dawum,4346,Linke,9,https://api.dawum.de/
