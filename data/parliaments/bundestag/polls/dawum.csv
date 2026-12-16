@@ -1,4 +1,7 @@
 source,source_poll_id,publication_date,period_start,period_end,period_text,surveyed_persons,parliament,institute,tasker,method,source_url
+dawum,4413,2026-12-15,2026-12-11,2026-12-14,,2003,Bundestag,INSA,BILD,Online,https://api.dawum.de/
+dawum,4412,2026-12-15,2026-12-08,2026-12-14,,2501,Bundestag,Forsa,RTL / n-tv,Telefonisch,https://api.dawum.de/
+dawum,4411,2026-12-15,2026-12-11,2026-12-14,,1833,Bundestag,YouGov,YouGov,Online,https://api.dawum.de/
 dawum,4410,2026-12-13,2026-12-07,2026-12-11,,1204,Bundestag,INSA,BILD am Sonntag,Telefon & Online,https://api.dawum.de/
 dawum,4409,2026-12-10,2026-12-03,2026-12-07,,2007,Bundestag,Ipsos,DER SPIEGEL,Online,https://api.dawum.de/
 dawum,4408,2026-12-10,2026-12-07,2026-12-09,,1285,Bundestag,Forschungsgruppe Wahlen,ZDF-Politbarometer,Telefon & Online,https://api.dawum.de/
